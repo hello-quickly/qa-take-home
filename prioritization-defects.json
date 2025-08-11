@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "title": "Login returns 200 on invalid credentials",
+    "area": "Auth"
+  },
+  {
+    "id": 2,
+    "title": "Remember-me has no effect",
+    "area": "Auth/UX"
+  },
+  {
+    "id": 3,
+    "title": "Transactions sort by amount is incorrect",
+    "area": "Transactions"
+  },
+  {
+    "id": 4,
+    "title": "Date filter off-by-one in some timezones",
+    "area": "Transactions"
+  },
+  {
+    "id": 5,
+    "title": "Amount formatting inconsistent (e.g., 3 decimals)",
+    "area": "UI"
+  },
+  {
+    "id": 6,
+    "title": "Transfer allows negative amount",
+    "area": "Payments"
+  },
+  {
+    "id": 7,
+    "title": "Transfer endpoint lacks auth check",
+    "area": "Security"
+  },
+  {
+    "id": 8,
+    "title": "Missing CSRF protection on forms",
+    "area": "Security"
+  },
+  {
+    "id": 9,
+    "title": "Dashboard table columns not aligned on mobile",
+    "area": "UI"
+  },
+  {
+    "id": 10,
+    "title": "Error messages are generic and not localized",
+    "area": "UX/I18N"
+  }
+]

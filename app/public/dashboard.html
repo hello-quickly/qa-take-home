@@ -1,0 +1,52 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quickly Demo - Dashboard</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="row">
+      <h1>Quickly Dashboard</h1>
+      <button id="logoutBtn">Logout</button>
+    </header>
+
+    <section class="card">
+      <h2>Transfer Funds</h2>
+      <form id="transferForm">
+        <label>To Account <input id="toAccount" placeholder="ACCT-12345" /></label>
+        <label>Amount <input id="amount" placeholder="100.00" /></label>
+        <button type="submit">Schedule Transfer</button>
+        <p class="hint">Note: Demo only. Do not enter real banking info.</p>
+        <p id="transferMsg" class="msg"></p>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Transactions</h2>
+      <div class="row">
+        <label>From <input type="date" id="from" /></label>
+        <label>To <input type="date" id="to" /></label>
+        <label>Sort
+          <select id="sort">
+            <option value="">(none)</option>
+            <option value="date">Date</option>
+            <option value="amount">Amount</option>
+          </select>
+        </label>
+        <button id="filterBtn">Apply</button>
+      </div>
+      <table id="txTable">
+        <thead>
+          <tr><th>Date</th><th>Description</th><th class="right">Amount (USD)</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </div>
+  <script src="/main.js"></script>
+</body>
+</html>
